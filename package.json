@@ -1,6 +1,6 @@
 {
   "name": "milis_log_demo",
-  "version": "0.0.1",
+  "version": "0.0.20261221164631",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$milis_log_demo",
     "$milis_log",
@@ -221,9 +225,5 @@
     "$mol_hotkey2",
     "$mol_labeler",
     "$mol_textarea"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
