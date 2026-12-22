@@ -1,6 +1,6 @@
 {
   "name": "milis_log_demo",
-  "version": "0.0.20261221164631",
+  "version": "0.0.20261222145336",
   "exports": {
     "node": {
       "import": "./node.mjs",
